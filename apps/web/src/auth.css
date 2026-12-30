@@ -1,0 +1,262 @@
+.login {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100svh;
+}
+.login-art {
+  position: relative;
+  background:
+    linear-gradient(90deg, transparent 58%, #0b0c0e),
+    linear-gradient(#0b0c0e73, transparent 24%, transparent 72%, #0b0c0ecc),
+    url(/assets/login-poster.svg) center 42% / cover;
+}
+.login-art,
+.booth-page header,
+.join-page header {
+  padding: 32px var(--gutter) 0;
+}
+.login-form,
+.centered {
+  display: grid;
+  place-items: center;
+  padding: 48px clamp(24px, 6vw, 88px);
+}
+.auth-form,
+.credentials,
+.reset,
+.welcome {
+  display: flex;
+  flex-direction: column;
+}
+.auth-form,
+.join form {
+  width: 100%;
+  max-width: 380px;
+  gap: 36px;
+}
+.credentials,
+.join .credentials {
+  gap: 18px;
+}
+.credentials .btn {
+  margin-top: 10px;
+}
+.booth-page,
+.join-page {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+.booth-page {
+  background: radial-gradient(
+    550px 500px at calc(100% - 310px) 380px,
+    rgba(214, 136, 92, 0.24),
+    rgba(120, 80, 96, 0.09) 55%,
+    transparent
+  );
+}
+.booth-page main,
+.join {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px 72px;
+}
+.booth {
+  position: relative;
+  width: min(440px, 100%);
+}
+.lz-projector {
+  display: none;
+}
+.screen {
+  position: relative;
+  padding: 40px 36px 28px;
+  border-radius: 22px;
+  background: linear-gradient(100deg, #3b3026, #221e1c 60%, #1b1a1b);
+  box-shadow:
+    inset 0 1px 0 #fff0d73d,
+    inset 0 0 0 1px #ffe2b021,
+    0 40px 90px -30px #edaa6066;
+}
+.screen h1,
+.reset h1 {
+  font-size: 32px;
+}
+.screen .auth-form {
+  gap: 26px;
+}
+.screen .link {
+  padding: 10px;
+}
+@media (min-width: 1120px) {
+  .booth {
+    width: 1080px;
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+  }
+  .lz-projector {
+    display: block;
+    position: absolute;
+    inset: 0;
+    margin: auto;
+  }
+  .screen {
+    width: 440px;
+    min-height: 520px;
+  }
+  .lz-reel {
+    animation: lz-turn 14s linear infinite;
+  }
+}
+@keyframes lz-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.join-page {
+  background: radial-gradient(550px 500px at 390px 340px, #d6885c4d, #7850601c 55%, transparent);
+}
+.join {
+  gap: clamp(44px, 8vw, 116px);
+  padding-inline: var(--gutter);
+}
+.join .ticket {
+  --tear: 280px;
+  flex: 1 1 410px;
+  max-width: 540px;
+  border-radius: 28px;
+  transform: rotate(-3deg);
+}
+.join .ticket > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 34px 36px;
+}
+.admission h1 {
+  font-size: clamp(36px, 4vw, 50px);
+  font-weight: 600;
+}
+.join .ticket footer {
+  min-height: 88px;
+  gap: 6px 16px;
+  flex-wrap: wrap;
+  margin: 0 30px;
+  padding: 12px 6px;
+}
+.join .ticket strong {
+  font-size: 18px;
+}
+.join form {
+  flex: 1 1 320px;
+}
+.welcome,
+.reset {
+  width: min(100%, 470px);
+  gap: 26px;
+}
+.reset {
+  padding: 36px;
+}
+.check-circle {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border: 1px solid #f2c48c70;
+  border-radius: 100%;
+  color: #f2c48c;
+  background: #f2c48c14;
+}
+.invalid-invite {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: 100svh;
+  padding: 0 20px 48px;
+  background: radial-gradient(420px 430px at 50% 25%, #d6885c2b, transparent);
+}
+.invalid-invite .seat-illustration {
+  width: min(455px, 47svh, 100vw);
+  height: auto;
+  max-width: 100vw;
+  flex: none;
+}
+.invalid-invite h1 {
+  font-size: clamp(25px, 3vw, 38px);
+  margin: 10px 0 14px;
+}
+.invalid-invite p {
+  color: #b0aaa1;
+  margin-bottom: 36px;
+}
+@media (max-width: 767px) {
+  .login {
+    display: flex;
+    position: relative;
+    align-items: flex-end;
+    isolation: isolate;
+  }
+  .login-art {
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 auto;
+    height: min(144vw, 67svh);
+    padding: 28px;
+    background:
+      linear-gradient(#0b0c0e80, transparent 26%, transparent 30%, #0b0c0eb8 52%, #0b0c0e 99%),
+      url(/assets/login-poster.svg) center -20vw/100% auto no-repeat;
+  }
+  .login-form {
+    width: 100%;
+    padding: clamp(190px, 41svh, 356px) 28px 36px;
+  }
+  .auth-form {
+    gap: 26px;
+  }
+  .login h1 {
+    font-size: clamp(31px, 9.2vw, 36px);
+  }
+  .screen,
+  .reset {
+    padding: 32px 24px;
+  }
+  .join {
+    flex-direction: column;
+    gap: 38px;
+    padding-block: 44px;
+  }
+  .join .ticket,
+  .join form {
+    flex: none;
+    max-width: 380px;
+    width: 100%;
+  }
+  .join .ticket {
+    transform: none;
+    --tear: 204px;
+    border-radius: 22px;
+  }
+  .join .ticket > div {
+    padding: 22px 26px;
+  }
+  .join .ticket footer {
+    min-height: 66px;
+    margin: 0 20px;
+  }
+  .join .ticket strong {
+    font-size: 14px;
+  }
+  .admission h1 {
+    font-size: 32px;
+  }
+  .invalid-invite p {
+    max-width: 155px;
+    text-wrap: balance;
+  }
+}

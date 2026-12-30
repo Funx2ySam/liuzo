@@ -1,0 +1,353 @@
+.admin-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-block: 32px 64px;
+}
+.admin-head,
+.section-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.admin-head {
+  flex-wrap: wrap;
+}
+.admin-shell main > h1 {
+  font-size: 36px;
+  margin-bottom: 36px;
+}
+.connection {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  vertical-align: middle;
+}
+.connection i {
+  width: 8px;
+  height: 8px;
+  border-radius: 100%;
+}
+.offline {
+  background: #eb9c8c14;
+  box-shadow: inset 0 0 0 1px #eb9c8c38;
+  color: #f0a090;
+  border-radius: 18px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.offline b {
+  font-weight: 500;
+}
+.section-bar {
+  min-height: 44px;
+}
+.overview {
+  display: grid;
+  gap: 40px;
+}
+.overview-row {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(312px, 4fr);
+  gap: clamp(32px, 5vw, 64px);
+}
+.overview-row > * {
+  min-width: 0;
+}
+.stage {
+  height: 392px;
+  border-radius: 22px;
+  position: relative;
+  overflow: hidden;
+  background: #121316;
+  box-shadow:
+    0 0 0 1px #ffffff14,
+    0 40px 80px -30px #d6885c57;
+}
+.stage-image {
+  width: 100%;
+  height: 100%;
+  object-position: 80% 50%;
+}
+.stage-shade {
+  background:
+    linear-gradient(90deg, #0b0c0ecc, transparent 52%), linear-gradient(transparent 48%, #0b0c0ebd);
+}
+.stage-caption {
+  position: absolute;
+  inset: auto 32px 28px;
+  font-size: 14px;
+}
+.stage-caption h1 {
+  font-size: 46px;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  margin: 2px 0;
+}
+.empty-stage {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #b0aaa1;
+}
+.empty-stage .seat-illustration {
+  width: auto;
+  height: 83%;
+}
+.track {
+  height: 4px;
+  background: #ffffff38;
+  border-radius: 4px;
+}
+.track > div {
+  height: 100%;
+  background: #f2c48c;
+  border-radius: inherit;
+  box-shadow: 0 0 14px #f2c48c;
+  transition: width 0.45s ease-out;
+}
+.side-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: center;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px 20px;
+  margin-bottom: 20px;
+}
+.metrics p {
+  font-size: 14px;
+  color: #b0aaa1;
+}
+.metrics .number {
+  font-size: clamp(38px, 3.6vw, 46px);
+  margin-top: 2px;
+}
+.playing {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  background: #ffffff17;
+  box-shadow: var(--glass);
+  border-radius: 18px;
+  padding: 12px 18px 12px 12px;
+}
+.playing > :first-child {
+  width: 60px;
+  height: 90px;
+  border-radius: 9px;
+}
+.playing .track {
+  height: 3px;
+}
+.chart,
+.history-table {
+  height: 242px;
+  margin-top: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.history-table {
+  overflow: auto;
+}
+.chart {
+  font-size: 13px;
+}
+.hot {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 18px;
+  font-size: 14px;
+}
+.hot .poster {
+  border-radius: 14px;
+}
+.friends {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.friend {
+  padding: 9px 0;
+}
+.friend .track {
+  background: #ffffff14;
+  margin-top: 8px;
+}
+.friend .track > div {
+  background: #d08a45;
+  box-shadow: none;
+}
+.kanban,
+.tickets {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 40px 24px;
+}
+.kanban section {
+  display: grid;
+  gap: 16px;
+}
+.kanban h2 {
+  margin-bottom: 4px;
+}
+.request-card {
+  padding: 14px;
+  display: grid;
+  gap: 14px;
+  border-radius: 20px;
+}
+.request-card .poster {
+  width: 88px;
+  flex: none;
+  border-radius: 10px;
+  align-self: flex-start;
+}
+.request-card h3 {
+  font-size: 19px;
+  line-height: 1.35;
+}
+.actions {
+  display: flex;
+  gap: 10px;
+}
+.actions .btn {
+  flex: 1;
+  min-height: 44px;
+}
+.tickets {
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+.table-group {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  margin-top: 44px;
+}
+.table-group .data-table td {
+  color: #c5bfb6;
+}
+.table-group .data-table td:first-child {
+  color: #f3efe8;
+}
+.table-group .data-table {
+  min-width: 680px;
+}
+.tasks {
+  table-layout: fixed;
+}
+.tasks :is(td, th):first-child {
+  width: 25%;
+}
+.tasks :is(td, th):nth-child(4) {
+  width: 27%;
+  white-space: normal;
+}
+.tasks :is(td, th):last-child {
+  width: 90px;
+}
+.task-progress {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #f2c48c;
+  font-size: 14px;
+}
+.task-progress .track {
+  flex: 1;
+  max-width: 170px;
+}
+.manage {
+  display: grid;
+  gap: 32px;
+  margin-top: 32px;
+}
+@media (max-width: 1040px) {
+  .admin-head .nav-pill a {
+    padding-inline: 13px;
+  }
+  .kanban {
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  }
+}
+@media (max-width: 900px) {
+  .admin-head .nav-pill {
+    order: 3;
+    width: 100%;
+    justify-content: space-around;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .overview-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .side-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    align-items: center;
+  }
+  .metrics {
+    margin: 0;
+  }
+}
+@media (max-width: 680px) {
+  .admin-shell {
+    padding-block: 24px 48px;
+    gap: 28px;
+    --gutter: 18px;
+  }
+  .admin-shell main > h1 {
+    font-size: 30px;
+    margin-bottom: 28px;
+  }
+  .admin-head .nav-pill {
+    justify-content: space-between;
+    font-size: 13px;
+  }
+  .admin-head .nav-pill a {
+    padding-inline: clamp(6px, 2.2vw, 14px);
+    gap: 4px;
+  }
+  .stage {
+    height: 300px;
+  }
+  .stage-caption {
+    inset: auto 22px 22px;
+  }
+  .stage-caption h1 {
+    font-size: 36px;
+  }
+  .side-stats {
+    display: flex;
+    align-items: stretch;
+  }
+  .metrics .number {
+    font-size: 38px;
+  }
+  .hot {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .table-group .data-table td:last-child,
+  .table-group .data-table th:last-child {
+    position: sticky;
+    right: 0;
+    background: linear-gradient(90deg, transparent, #0b0c0e 15%);
+    padding-left: 16px;
+  }
+  .sheet {
+    padding: 26px;
+  }
+}
